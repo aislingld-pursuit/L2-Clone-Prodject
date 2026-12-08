@@ -1,0 +1,36 @@
+SiteAssure / Wisper
+===================
+
+Copyright (c) 2026 Aisling Leiva-Davila and Raphael Ribot.
+Licensed under the MIT License — see LICENSE.
+
+Authorship
+----------
+
+Built for Pursuit L2 Cycle 2 by:
+
+  Aisling Leiva-Davila   github.com/aislingld-pursuit · github.com/nessaisling-lab
+  Raphael Ribot          github.com/raphaelribot-pursuit
+
+Contribution split at the time this fork was taken (`git shortlog` on the parent
+repository, 153 commits total):
+
+  aislingld-pursuit      123
+  nessaisling-lab         28   (also Aisling Leiva-Davila)
+  raphaelribot-pursuit     2
+
+Both authors hold copyright in their own contributions. This fork continues
+development under Aisling Leiva-Davila; the licence above is applied to the work
+as a whole and Raphael Ribot's contributions are credited here and retained in
+the git history.
+
+Lineage
+-------
+
+  aislingld-pursuit/L2-Clone-Prodject      original Whisper-clone project
+    -> raphaelribot-pursuit/L2-C2-Solution  L2 Cycle 2 collaboration
+       -> nessaisling-lab/L2-C2-Solution    this fork
+
+Third-party components retain their own licences; see Cargo.toml and
+package.json for the dependency sets, and wisper-core/ for the vendored
+transcription engine.
